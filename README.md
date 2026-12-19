@@ -1,9 +1,6 @@
 # Welcome!
 Check out my web apps and video game demos!
 
-## Latest Project
-- Team Builder with Vue
-
 <!--
 **sagepoweron/sagepoweron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
